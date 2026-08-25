@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Checkpoints
+results/*.pth
+results/*.pt
+results/*.ckpt
+results/**/*.pth
+results/**/*.pt
+results/**/*.ckpt
+
+# Misc
+.DS_Store

@@ -1,0 +1,46 @@
+#/home/ihjung/2026/ADLip2/results/no_lambdamouthL 이거 학습시킨거 아마도.. 
+data:
+  root: /home/ihjung/HDTF_ssd/processed
+  samples_per_video: 100
+  splits_dir: /home/ihjung/2026/ADLip2/data/splits
+
+model:
+  alpha: 0.2
+  dim: 512
+  num_heads: 8
+  spatial_layers: 2
+  temporal_layers: 2
+  audio_len: 5
+  ffn_dim_ratio: 4
+  dropout: 0.1
+
+loss:
+  lambda_latent: 1.0
+  lambda_same: 0.05
+  lambda_diff: 0.05
+  diff_margin: 0.3
+  lambda_silence: 0.05
+  lambda_delta_reg: 0.03
+  lambda_smooth: 0.1
+  lambda_mouth: 0.0
+  lambda_sync: 0.0
+
+
+syncnet:
+  ckpt_path: /home/ihjung/MuseTalk/models/syncnet/latentsync_syncnet.pt
+
+train:
+  epochs: 25
+  lr: 5e-5
+  batch_size: 4 
+  num_workers: 4
+  seed: 42
+
+vae:
+  model_name: stabilityai/sd-vae-ft-mse
+
+results:
+  root: /home/ihjung/2026/ADLip2/results
+
+sample:
+  save_every: 5
