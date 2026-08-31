@@ -1,5 +1,4 @@
 
-[Uploading 26-1성과공유회.pdf…]()
 [ADLip_README.md](https://github.com/user-attachments/files/31525823/ADLip_README.md)
 # ADLip
 
